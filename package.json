@@ -1,0 +1,35 @@
+{
+    "name": "ai-business-automation",
+    "version": "1.0.0",
+    "description": "AI Business Automation for WordPress – React Admin SPA",
+    "private": true,
+    "scripts": {
+        "build":   "wp-scripts build src/index.jsx --output-path=assets/js --output-filename=admin.js",
+        "start":   "wp-scripts start src/index.jsx --output-path=assets/js --output-filename=admin.js",
+        "lint:js": "wp-scripts lint-js src/",
+        "packages-update": "wp-scripts packages-update"
+    },
+    "dependencies": {
+        "@wordpress/api-fetch": "^6.0",
+        "@wordpress/components": "^25.0",
+        "@wordpress/data": "^9.0",
+        "@wordpress/edit-post": "^7.0",
+        "@wordpress/element": "^5.0",
+        "@wordpress/i18n": "^4.0",
+        "@wordpress/plugins": "^6.0",
+        "@wordpress/url": "^3.0",
+        "react": "^18.0",
+        "react-dom": "^18.0",
+        "reactflow": "^11.0",
+        "recharts": "^2.8",
+        "zustand": "^4.4"
+    },
+    "devDependencies": {
+        "@wordpress/scripts": "^27.0",
+        "@types/react": "^18.0",
+        "@types/react-dom": "^18.0"
+    },
+    "browserslist": [
+        "extends @wordpress/browserslist-config"
+    ]
+}

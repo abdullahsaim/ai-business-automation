@@ -1,0 +1,103 @@
+# Copyright (C) 2026 AI Business Automation for WordPress
+# This file is distributed under the same license as the AI Business Automation for WordPress plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Business Automation for WordPress 1.0.0\n"
+"Report-Msgid-Bugs-To: https://aibawp.com/support\n"
+"POT-Creation-Date: 2026-03-15T00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: WP-CLI 2.8.0\n"
+"X-Domain: ai-business-automation\n"
+
+#. Plugin Name of the plugin
+msgid "AI Business Automation for WordPress"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://aibawp.com"
+msgstr ""
+
+#. Description of the plugin
+msgid "AI-powered automation for marketing, SEO, customer support, content creation, and e-commerce. Your intelligent business co-pilot inside WordPress."
+msgstr ""
+
+#. Author of the plugin
+msgid "AIBAWP Team"
+msgstr ""
+
+#: includes/class-activator.php:51
+msgid "AI Business Automation requires WordPress %s or higher."
+msgstr ""
+
+#: includes/class-activator.php:73
+msgid "Hello! How can I help you today?"
+msgstr ""
+
+#: admin/class-admin-menu.php
+msgid "AI Business Automation"
+msgstr ""
+
+#: admin/class-admin-menu.php
+msgid "AI Automation"
+msgstr ""
+
+#: admin/class-admin-menu.php
+msgid "Dashboard"
+msgstr ""
+
+#: admin/class-admin-menu.php
+msgid "Content AI"
+msgstr ""
+
+#: admin/class-admin-menu.php
+msgid "SEO Tools"
+msgstr ""
+
+#: admin/class-admin-menu.php
+msgid "AI Chatbot"
+msgstr ""
+
+#: admin/class-admin-menu.php
+msgid "WooCommerce AI"
+msgstr ""
+
+#: admin/class-admin-menu.php
+msgid "Automations"
+msgstr ""
+
+#: admin/class-admin-menu.php
+msgid "Marketing"
+msgstr ""
+
+#: admin/class-admin-menu.php
+msgid "Analytics"
+msgstr ""
+
+#: admin/class-admin-menu.php
+msgid "Settings"
+msgstr ""
+
+#: admin/class-admin-menu.php
+msgid "Loading AI Business Automation..."
+msgstr ""
+
+#: modules/chatbot/class-chatbot-module.php
+msgid "You've sent too many messages. Please wait a moment."
+msgstr ""
+
+#: modules/chatbot/class-conversation-manager.php
+msgid "You must be logged in."
+msgstr ""
+
+#: services/class-license-service.php
+msgid "Your AI credits are running low (%d remaining). <a href=\"%s\">Top up now</a> to keep automations running."
+msgstr ""
+
+#: services/class-license-service.php
+msgid "AI Business Automation — You're on the free plan. <a href=\"%s\" target=\"_blank\">Upgrade to Pro</a> to unlock chatbot training, WooCommerce AI, and unlimited content generation."
+msgstr ""

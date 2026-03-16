@@ -1,0 +1,25 @@
+parameters:
+    level: 6
+    paths:
+        - includes
+        - modules
+        - services
+        - api
+        - admin
+        - database
+        - integrations
+    excludePaths:
+        - vendor
+        - node_modules
+        - tests
+    bootstrapFiles:
+        - vendor/php-stubs/wordpress-stubs/wordpress-stubs.php
+        - vendor/php-stubs/woocommerce-stubs/woocommerce-stubs.php
+    ignoreErrors:
+        # WordPress global functions used before WP bootstrap.
+        - '#Function (add_action|add_filter|apply_filters|do_action|get_option|update_option|current_user_can|is_user_logged_in|wp_|get_|sanitize_|esc_) not found#'
+        # WooCommerce global functions.
+        - '#Function (wc_|WC) .* not found#'
+        # Dynamic class resolution via module() method.
+        - '#Cannot call method .* on mixed#'
+    treatPhpDocTypesAsCertain: false

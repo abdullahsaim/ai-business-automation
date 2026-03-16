@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<ruleset name="AIBAWP">
+    <description>AIBAWP Coding Standards – WordPress + custom rules</description>
+
+    <!-- Scan these directories -->
+    <file>.</file>
+
+    <!-- Exclude non-PHP directories and vendor -->
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+    <exclude-pattern>*/node_modules/*</exclude-pattern>
+    <exclude-pattern>*/tests/coverage/*</exclude-pattern>
+    <exclude-pattern>*.js</exclude-pattern>
+    <exclude-pattern>*.jsx</exclude-pattern>
+    <exclude-pattern>*.css</exclude-pattern>
+
+    <!-- Use WordPress Coding Standards -->
+    <rule ref="WordPress">
+        <!-- Allow short ternary operators -->
+        <exclude name="WordPress.PHP.DisallowShortTernary"/>
+        <!-- Allow modern PHP type declarations -->
+        <exclude name="Universal.NamingConventions.NoReservedKeywordParameterNames"/>
+    </rule>
+
+    <!-- Require proper file headers -->
+    <rule ref="WordPress.Files.FileName">
+        <properties>
+            <property name="strict_class_file_names" value="false"/>
+        </properties>
+    </rule>
+
+    <!-- PHP version requirement -->
+    <config name="minimum_supported_wp_version" value="6.4"/>
+    <config name="testVersion" value="8.1-"/>
+
+    <!-- Text domain for i18n functions -->
+    <rule ref="WordPress.WP.I18n">
+        <properties>
+            <property name="text_domain" type="array">
+                <element value="ai-business-automation"/>
+            </property>
+        </properties>
+    </rule>
+</ruleset>
